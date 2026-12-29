@@ -1,0 +1,156 @@
+[
+  {
+    "id": "1",
+    "title": "ALLAH Gwani Soyayya da Shakuwa",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:42",
+    "durationMs": 222000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_ALLAH_Gwani_Soyayya_da_Shakuwa.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500&auto=format&fit=crop&q=60",
+    "category": "Popular"
+  },
+  {
+    "id": "2",
+    "title": "Aslam",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "4:15",
+    "durationMs": 255000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Aslam.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&auto=format&fit=crop&q=60",
+    "category": "Acoustic"
+  },
+  {
+    "id": "3",
+    "title": "Babbar Yarinya",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:58",
+    "durationMs": 238000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Babbar_Yarinya.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500&auto=format&fit=crop&q=60",
+    "category": "Movie Soundtrack"
+  },
+  {
+    "id": "4",
+    "title": "Bayan rai",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:30",
+    "durationMs": 210000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Bayan_rai.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&auto=format&fit=crop&q=60",
+    "category": "Party Hits"
+  },
+  {
+    "id": "5",
+    "title": "Fati Washa Gamdakatar",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "4:05",
+    "durationMs": 245000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Fati_Washa_Gamdakatar.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500&auto=format&fit=crop&q=60",
+    "category": "Party Hits"
+  },
+  {
+    "id": "6",
+    "title": "Ina nan dake",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:42",
+    "durationMs": 222000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Ina_nan_dake.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&auto=format&fit=crop&q=60",
+    "category": "Popular"
+  },
+  {
+    "id": "7",
+    "title": "Ki aminta dani",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "4:15",
+    "durationMs": 255000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Ki_aminta_dani.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500&auto=format&fit=crop&q=60",
+    "category": "Acoustic"
+  },
+  {
+    "id": "8",
+    "title": "Latifa Soyayya da Shakuwa",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:58",
+    "durationMs": 238000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Latifa_Soyayya_da_Shakuwa.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&auto=format&fit=crop&q=60",
+    "category": "Movie Soundtrack"
+  },
+  {
+    "id": "9",
+    "title": "Me kika rike",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:30",
+    "durationMs": 210000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Me_kika_rike.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500&auto=format&fit=crop&q=60",
+    "category": "Party Hits"
+  },
+  {
+    "id": "10",
+    "title": "Soyayya da Shakuwa Hausa Song",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "4:05",
+    "durationMs": 245000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Soyayya_da_Shakuwa_Hausa_Song.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&auto=format&fit=crop&q=60",
+    "category": "Popular"
+  },
+  {
+    "id": "11",
+    "title": "Soyayya dadi",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:42",
+    "durationMs": 222000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Soyayya_dadi.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500&auto=format&fit=crop&q=60",
+    "category": "Acoustic"
+  },
+  {
+    "id": "12",
+    "title": "Xani gida",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "4:15",
+    "durationMs": 255000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Xani_gida.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&auto=format&fit=crop&q=60",
+    "category": "Movie Soundtrack"
+  },
+  {
+    "id": "13",
+    "title": "Yankan Baya",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:58",
+    "durationMs": 238000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Yankan_Baya.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500&auto=format&fit=crop&q=60",
+    "category": "Party Hits"
+  },
+  {
+    "id": "14",
+    "title": "Yar fara",
+    "artist": "Adam A Zango",
+    "album": "Adam A Zango Collection",
+    "duration": "3:30",
+    "durationMs": 210000,
+    "audioUrl": "https://cdn.jsdelivr.net/gh/pavecoin/adam-a-zango@main/Adam_A_Zango_Yar_fara.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&auto=format&fit=crop&q=60",
+    "category": "Popular"
+  }
+]
